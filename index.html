@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أكاديمية نور الفرقان لتعليم القرآن</title>
+  <meta name="description" content="أكاديمية نور الفرقان لتعليم القرآن الكريم عن بُعد بأحدث الطرق التفاعلية" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/Jm44f1K1Qx2xZy0kM7Q2cB8m5vJ8z4e3jv1z8+7u1f5a2JxG5Q1H9m7W5U4rF3L9R7r8F7xA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            islamic: '#114B3A',
+            gold: '#D4AF37',
+            cream: '#F9F7F1',
+            sand: '#F3E5AB'
+          },
+          boxShadow: {
+            soft: '0 20px 45px -20px rgba(17, 75, 58, 0.28)',
+            glow: '0 18px 35px -18px rgba(212, 175, 55, 0.45)'
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif']
+          },
+          animation: {
+            float: 'float 8s ease-in-out infinite',
+            fadeUp: 'fadeUp 0.9s ease-out both'
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' }
+            },
+            fadeUp: {
+              '0%': { opacity: 0, transform: 'translateY(16px)' },
+              '100%': { opacity: 1, transform: 'translateY(0)' }
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(212, 175, 55, 0.14), transparent 28%),
+        radial-gradient(circle at left center, rgba(17, 75, 58, 0.09), transparent 24%),
+        linear-gradient(180deg, #fbfaf5 0%, #f9f7f1 100%);
+    }
+    .section-grid {
+      background-image:
+        linear-gradient(rgba(17, 75, 58, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(17, 75, 58, 0.03) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      bottom: -0.45rem;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, #D4AF37, #114B3A);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.25s ease;
+    }
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+  </style>
+</head>
+<body class="text-islamic antialiased">
+  <div class="min-h-screen relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-80 h-80 bg-gold/10 rounded-full blur-3xl -translate-y-1/3 translate-x-1/3 pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-islamic/10 rounded-full blur-3xl translate-y-1/3 -translate-x-1/3 pointer-events-none"></div>
+
+    <header class="sticky top-0 z-50 border-b border-islamic/10 bg-cream/85 backdrop-blur-xl">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20 gap-4">
+          <a href="#home" class="flex items-center gap-3 group shrink-0">
+            <div class="w-11 h-11 rounded-2xl bg-white overflow-hidden border border-gold/30 shadow-soft group-hover:scale-105 transition-transform">
+              <img src="2.PNG" alt="شعار أكاديمية نور الفرقان" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <div class="text-lg sm:text-xl font-extrabold leading-none">أكاديمية نور الفرقان</div>
+              <div class="text-xs sm:text-sm text-islamic/70">لتعليم القرآن الكريم</div>
+            </div>
+          </a>
+
+          <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-islamic/80">
+            <a class="nav-link hover:text-islamic transition-colors" href="#home">الرئيسية</a>
+            <a class="nav-link hover:text-islamic transition-colors" href="#features">مميزاتنا</a>
+            <a class="nav-link hover:text-islamic transition-colors" href="#packages">الباقات</a>
+            <a class="nav-link hover:text-islamic transition-colors" href="#contact">تواصل معنا</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <a href="https://wa.me/201115365055" target="_blank" rel="noreferrer" class="hidden sm:inline-flex items-center gap-2 rounded-full border border-gold/60 bg-white/80 px-5 py-3 text-sm font-bold text-islamic shadow-sm hover:shadow-glow hover:-translate-y-0.5 transition-all">
+              <i class="fa-brands fa-whatsapp text-green-600 text-lg"></i>
+              احجز الآن
+            </a>
+            <button id="menuButton" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-islamic/15 bg-white/90 text-islamic shadow-sm" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileMenu">
+              <i class="fa-solid fa-bars text-lg"></i>
+            </button>
+          </div>
+        </div>
+
+        <div id="mobileMenu" class="lg:hidden hidden pb-5">
+          <div class="grid gap-2 rounded-3xl border border-islamic/10 bg-white/95 p-4 shadow-soft">
+            <a class="rounded-2xl px-4 py-3 font-bold text-islamic hover:bg-cream transition-colors" href="#home">الرئيسية</a>
+            <a class="rounded-2xl px-4 py-3 font-bold text-islamic hover:bg-cream transition-colors" href="#features">مميزاتنا</a>
+            <a class="rounded-2xl px-4 py-3 font-bold text-islamic hover:bg-cream transition-colors" href="#packages">الباقات</a>
+            <a class="rounded-2xl px-4 py-3 font-bold text-islamic hover:bg-cream transition-colors" href="#contact">تواصل معنا</a>
+            <a class="mt-2 inline-flex items-center justify-center gap-2 rounded-2xl bg-islamic px-4 py-3 font-bold text-white shadow-soft" href="https://wa.me/201032568239" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-whatsapp text-green-400 text-lg"></i>
+              احجز الآن عبر واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="py-12 sm:py-16 lg:py-18">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-12 items-center max-w-4xl mx-auto">
+            <div class="animate-fadeUp text-center">
+              <div class="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-white/80 px-4 py-2 text-sm font-bold text-islamic shadow-sm mb-7 mx-auto">
+                <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+                تعليم القرآن الكريم عن بُعد بأحدث الطرق التفاعلية
+              </div>
+
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.15] text-islamic max-w-3xl mx-auto">
+                نور في قلبك  يدوم مدى الحياة
+              </h1>
+
+              <p class="mt-7 text-lg sm:text-xl leading-9 text-islamic/75 max-w-2xl mx-auto">
+                أكاديمية متخصصة في تعليم القرآن الكريم للأطفال والناشئة بطريقة محببة، متابعة مستمرة، ومعلمين ومعلمات على أعلى مستوى من الكفاءة.
+              </p>
+
+              <div class="mt-9 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="inline-flex items-center justify-center gap-3 rounded-2xl bg-islamic px-8 py-4 min-w-56 text-white text-base font-bold shadow-soft hover:-translate-y-0.5 hover:bg-islamic/95 transition-all">
+                  <i class="fa-solid fa-circle-play"></i>
+                  ابدأ رحلتك  مع القرآن
+                </a>
+                <a href="#features" class="inline-flex items-center justify-center gap-3 rounded-2xl border border-islamic/15 bg-white/85 px-8 py-4 min-w-56 text-base font-bold text-islamic shadow-sm hover:shadow-glow hover:-translate-y-0.5 transition-all">
+                  <i class="fa-solid fa-arrow-down-long text-gold"></i>
+                  اكتشف المميزات
+                </a>
+              </div>
+
+              <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
+                <div class="rounded-2xl bg-white/80 border border-islamic/10 p-4 shadow-sm">
+                  <div class="text-gold text-2xl mb-2"><i class="fa-solid fa-video"></i></div>
+                  <div class="font-bold">حصص مباشرة</div>
+                  <div class="text-sm text-islamic/65 mt-1">بأجواء تفاعلية مريحة</div>
+                </div>
+                <div class="rounded-2xl bg-white/80 border border-islamic/10 p-4 shadow-sm">
+                  <div class="text-gold text-2xl mb-2"><i class="fa-solid fa-person-chalkboard"></i></div>
+                  <div class="font-bold">متابعة مستمرة</div>
+                  <div class="text-sm text-islamic/65 mt-1">تقارير دورية للأهل</div>
+                </div>
+                <div class="rounded-2xl bg-white/80 border border-islamic/10 p-4 shadow-sm">
+                  <div class="text-gold text-2xl mb-2"><i class="fa-solid fa-award"></i></div>
+                  <div class="font-bold">بيئة آمنة</div>
+                  <div class="text-sm text-islamic/65 mt-1">تعليم مهذب ومحفز</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="py-24 sm:py-28 section-grid">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-white/80 px-4 py-2 text-sm font-bold text-islamic shadow-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+              مميزات الأكاديمية
+            </div>
+            <h2 class="mt-5 text-3xl sm:text-4xl font-black text-islamic">رحلة تعليمية متكاملة تجمع الإتقان والراحة</h2>
+            <p class="mt-4 text-lg text-islamic/70 leading-8">نوفر بيئة تعليمية مدروسة تساعد الطفل على التعلّم بثقة وتقدّم واضح، مع أدوات متابعة تضمن أفضل النتائج.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-7">
+            <div class="rounded-3xl bg-white/85 border border-islamic/10 p-7 shadow-soft hover:-translate-y-1 transition-transform">
+              <div class="w-14 h-14 rounded-2xl bg-islamic text-white flex items-center justify-center text-2xl shadow-sm"><i class="fa-solid fa-chalkboard-user"></i></div>
+              <h3 class="mt-5 text-xl font-extrabold">بيئة تعليمية تفاعلية</h3>
+              <p class="mt-3 text-islamic/70 leading-8">دروس مشوقة ونشطة تجعل الطفل يحب التعلّم ويشارك بثقة.</p>
+            </div>
+            <div class="rounded-3xl bg-white/85 border border-islamic/10 p-7 shadow-soft hover:-translate-y-1 transition-transform">
+              <div class="w-14 h-14 rounded-2xl bg-gold text-islamic flex items-center justify-center text-2xl shadow-sm"><i class="fa-solid fa-calendar-check"></i></div>
+              <h3 class="mt-5 text-xl font-extrabold">مرونة في المواعيد</h3>
+              <p class="mt-3 text-islamic/70 leading-8">اختر الأوقات التي تناسب جدول الأسرة بسهولة ودون ضغط.</p>
+            </div>
+            <div class="rounded-3xl bg-white/85 border border-islamic/10 p-7 shadow-soft hover:-translate-y-1 transition-transform">
+              <div class="w-14 h-14 rounded-2xl bg-islamic text-white flex items-center justify-center text-2xl shadow-sm"><i class="fa-solid fa-chart-line"></i></div>
+              <h3 class="mt-5 text-xl font-extrabold">متابعة دورية وتقارير</h3>
+              <p class="mt-3 text-islamic/70 leading-8">تقارير واضحة عن مستوى الحفظ والنطق والتقدم الأسبوعي.</p>
+            </div>
+            <div class="rounded-3xl bg-white/85 border border-islamic/10 p-7 shadow-soft hover:-translate-y-1 transition-transform">
+              <div class="w-14 h-14 rounded-2xl bg-gold text-islamic flex items-center justify-center text-2xl shadow-sm"><i class="fa-solid fa-user-graduate"></i></div>
+              <h3 class="mt-5 text-xl font-extrabold">مدرسين ومدرسات متخصصين</h3>
+              <p class="mt-3 text-islamic/70 leading-8">فريق مؤهل للتعامل مع الأطفال بأسلوب تربوي ولطيف.</p>
+            </div>
+            <div class="rounded-3xl bg-white/85 border border-islamic/10 p-7 shadow-soft hover:-translate-y-1 transition-transform sm:col-span-2 xl:col-span-2">
+              <div class="w-14 h-14 rounded-2xl bg-islamic text-white flex items-center justify-center text-2xl shadow-sm"><i class="fa-solid fa-video"></i></div>
+              <h3 class="mt-5 text-xl font-extrabold">تعليم أونلاين عن طريق مكالمات فيديو</h3>
+              <p class="mt-3 text-islamic/70 leading-8 max-w-3xl">بيئة رقمية آمنة وسهلة الاستخدام تتيح التفاعل المباشر، المراجعة الفورية، وتحفيز الطفل على التقدم خطوة بخطوة.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="packages" class="py-24 sm:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-white/80 px-4 py-2 text-sm font-bold text-islamic shadow-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+              الباقات
+            </div>
+            <h2 class="mt-5 text-3xl sm:text-4xl font-black text-islamic">باقات متنوعة تناسب احتياج كل أسرة</h2>
+            <p class="mt-4 text-lg text-islamic/70 leading-8">اختر الباقة المناسبة لك حسب وقتك واحتياجك، مع مرونة كاملة في الجدولة والمتابعة.</p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-7">
+            <article class="rounded-[2rem] bg-white/90 border border-islamic/10 shadow-soft p-8 relative overflow-hidden hover:-translate-y-1 transition-transform">
+              <div class="absolute top-0 left-0 w-28 h-28 bg-gold/10 rounded-full blur-2xl"></div>
+              <div class="relative">
+                <div class="inline-flex items-center gap-2 rounded-full bg-islamic/8 px-4 py-2 text-sm font-bold text-islamic">
+                  <i class="fa-solid fa-star text-gold"></i>
+                  باقة البداية
+                </div>
+                <h3 class="mt-5 text-2xl font-black">4 حصص</h3>
+                <p class="mt-3 text-islamic/70 leading-8">مثالية للتجربة الأولى أو للمتابعة الأسبوعية الخفيفة.</p>
+                <div class="mt-6 rounded-2xl bg-cream p-5 border border-gold/25">
+                  <div class="flex items-baseline justify-between gap-4">
+                    <span class="text-sm font-bold text-islamic/70">مناسبة لـ</span>
+                    <span class="text-lg font-black text-islamic">الأسرة الجديدة</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-[2rem] bg-gradient-to-br from-islamic to-[#0b3d2f] text-white shadow-soft p-8 relative overflow-hidden border border-white/10 hover:-translate-y-1 transition-transform">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-gold/15 rounded-full blur-2xl"></div>
+              <div class="relative">
+                <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-bold border border-white/10">
+                  <i class="fa-solid fa-crown text-gold"></i>
+                  الباقة الأكثر طلبًا
+                </div>
+                <h3 class="mt-5 text-2xl font-black">6 حصص</h3>
+                <p class="mt-3 text-white/80 leading-8">توازن ممتاز بين الحفظ والمراجعة والمتابعة المستمرة.</p>
+                <div class="mt-6 rounded-2xl bg-white/10 p-5 border border-white/10">
+                  <div class="flex items-baseline justify-between gap-4">
+                    <span class="text-sm font-bold text-white/70">مناسبة لـ</span>
+                    <span class="text-lg font-black">الجدول المتوازن</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-[2rem] bg-white/90 border border-islamic/10 shadow-soft p-8 relative overflow-hidden hover:-translate-y-1 transition-transform">
+              <div class="absolute top-0 left-0 w-28 h-28 bg-islamic/10 rounded-full blur-2xl"></div>
+              <div class="relative">
+                <div class="inline-flex items-center gap-2 rounded-full bg-gold/15 px-4 py-2 text-sm font-bold text-islamic">
+                  <i class="fa-solid fa-gem text-gold"></i>
+                  باقة التميز
+                </div>
+                <h3 class="mt-5 text-2xl font-black">12 حصة</h3>
+                <p class="mt-3 text-islamic/70 leading-8">للتقدم السريع والمتابعة المكثفة والوصول لنتائج أكبر.</p>
+                <div class="mt-6 rounded-2xl bg-cream p-5 border border-gold/25">
+                  <div class="flex items-baseline justify-between gap-4">
+                    <span class="text-sm font-bold text-islamic/70">مناسبة لـ</span>
+                    <span class="text-lg font-black text-islamic">الالتزام العالي</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-10 sm:py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="rounded-[2.25rem] bg-gradient-to-br from-islamic via-islamic/95 to-[#0b3d2f] text-white shadow-soft p-10 sm:p-14 border border-white/10 relative overflow-hidden">
+            <div class="absolute -left-10 top-1/2 w-40 h-40 rounded-full bg-gold/15 blur-3xl"></div>
+            <div class="absolute -right-12 bottom-0 w-48 h-48 rounded-full bg-white/10 blur-3xl"></div>
+            <div class="relative grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
+              <div>
+                <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-bold border border-white/10">
+                  <i class="fa-solid fa-book-quran text-gold"></i>
+                  هدفنا
+                </div>
+                <blockquote class="mt-5 text-3xl sm:text-4xl lg:text-5xl font-black leading-[1.4]">
+                  ليس فقط الحفظ... بل الفهم والتدبر والعمل بآيات الله
+                </blockquote>
+                <p class="mt-5 text-white/80 text-lg leading-8 max-w-2xl">
+                  نؤمن أن تعليم القرآن رحلة تربوية متكاملة، تبدأ بالحفظ الصحيح وتمتد إلى حب الآيات وفهم معانيها وتطبيقها في الحياة اليومية.
+                </p>
+              </div>
+              <div class="flex justify-center lg:justify-end">
+                <div class="w-full max-w-md rounded-[2rem] bg-white/10 border border-white/10 p-6 shadow-glow backdrop-blur-sm">
+                  <div class="aspect-[4/3] rounded-[1.7rem] bg-white/95 text-islamic p-6 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -left-8 -top-8 w-32 h-32 bg-gold/20 rounded-full blur-2xl"></div>
+                    <div class="relative flex items-start justify-between gap-4">
+                      <div>
+                        <div class="text-gold text-4xl"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="mt-4 text-2xl font-black">نور الفرقان</div>
+                        <div class="text-islamic/65">القرآن حياة وطمأنينة</div>
+                      </div>
+                      <div class="rounded-2xl bg-cream px-4 py-3 border border-gold/25 text-center">
+                        <div class="text-2xl font-black">1</div>
+                        <div class="text-xs font-bold text-islamic/70">رحلة</div>
+                      </div>
+                    </div>
+                    <div class="relative rounded-2xl bg-gradient-to-r from-islamic to-islamic/80 text-white p-4 shadow-soft">
+                      <div class="font-bold text-lg">مع كل آية</div>
+                      <div class="text-white/80 text-sm mt-1">نزرع فهمًا، قيمةً، وعملًا صالحًا</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="pt-24 pb-10 sm:pt-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-[2.25rem] bg-white/90 border border-islamic/10 shadow-soft overflow-hidden">
+          <div class="grid lg:grid-cols-[1.1fr_0.9fr]">
+            <div class="p-8 sm:p-12 bg-gradient-to-br from-cream via-white to-cream">
+              <div class="inline-flex items-center gap-2 rounded-full bg-gold/15 px-4 py-2 text-sm font-bold text-islamic border border-gold/25">
+                <i class="fa-brands fa-whatsapp text-green-600 text-lg"></i>
+                تواصل سريع عبر واتساب
+              </div>
+              <h2 class="mt-5 text-3xl sm:text-4xl font-black text-islamic">احجز الآن وابدأ رحلتك  مع القرآن</h2>
+              <p class="mt-4 text-lg text-islamic/70 leading-8 max-w-2xl">سعدنا بخدمتكم والإجابة عن جميع الاستفسارات الخاصة بالباقات والمواعيد وآلية التسجيل.</p>
+
+              <div class="mt-8 grid sm:grid-cols-2 gap-5 max-w-2xl">
+                <a href="https://wa.me/201032568239" target="_blank" rel="noreferrer" class="rounded-2xl bg-islamic text-white p-5 shadow-soft hover:-translate-y-0.5 transition-all">
+                  <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center"><i class="fa-brands fa-whatsapp text-2xl text-green-400"></i></div>
+                    <div>
+                      <div class="text-sm text-white/75">رقم الواتساب</div>
+                      <div class="text-xl font-black">تواصل معنا</div>
+                    </div>
+                  </div>
+                </a>
+                <div class="rounded-2xl bg-white border border-islamic/10 p-5 shadow-sm">
+                  <div class="text-sm text-islamic/65">متاح للتواصل</div>
+                  <div class="mt-2 text-xl font-black text-islamic">طوال أيام الأسبوع</div>
+                  <div class="mt-2 text-sm text-islamic/70">للرد على الاستفسارات وحجز المواعيد</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-8 sm:p-12 bg-islamic text-white relative overflow-hidden">
+              <div class="absolute inset-0 opacity-25" style="background-image: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.28), transparent 18%), radial-gradient(circle at 80% 20%, rgba(212,175,55,0.3), transparent 16%), radial-gradient(circle at 50% 80%, rgba(255,255,255,0.12), transparent 20%);"></div>
+              <div class="relative h-full flex flex-col justify-between gap-8">
+                <div>
+                  <div class="text-gold text-4xl"><i class="fa-solid fa-mosque"></i></div>
+                  <div class="mt-5 text-2xl font-black">نور الفرقان ... طريقك للتميز والنجاح</div>
+                  <p class="mt-4 text-white/80 leading-8">نرافقكم  من أول حرف إلى ثبات الحفظ، في رحلة تربط القرآن بالحياة والقدوة الحسنة.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div class="rounded-2xl bg-white/10 border border-white/10 p-4">
+                    <div class="text-gold mb-2"><i class="fa-solid fa-shield-heart text-xl"></i></div>
+                    <div class="font-bold">بيئة آمنة ومحفزة</div>
+                  </div>
+                  <div class="rounded-2xl bg-white/10 border border-white/10 p-4">
+                    <div class="text-gold mb-2"><i class="fa-solid fa-graduation-cap text-xl"></i></div>
+                    <div class="font-bold">تعليم قائم على التدرج</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="py-8 text-center text-islamic/70 text-sm sm:text-base">
+          © <span id="year"></span> أكاديمية نور الفرقان لتعليم القرآن
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const menuButton = document.getElementById('menuButton');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuButton.setAttribute('aria-expanded', String(isHidden));
+      });
+
+      mobileMenu.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuButton.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  </script>
+</body>
+</html>
